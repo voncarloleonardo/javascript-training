@@ -1,0 +1,16 @@
+{
+  "name": "javascript-training",
+  "version": "1.0.0",
+  "description": "A barebones Node.js REST API with Swagger docs",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
